@@ -1,0 +1,27 @@
+[
+  {
+    "Role": "Blood Bank",
+    "BussName": "Test Business",
+    "Username": "Hindi1",
+    "UserEmail": "testall@mail.com",
+    "UserPass": "password12345"
+  },{
+    "Role": "Blood Bank",
+    "BussName": "Test Business1",
+    "Username": "Hindi2",
+    "UserEmail": "testme@mail.com",
+    "UserPass": "password2345"
+  },{
+    "Role": "Blood Bank",
+    "BussName": "Test Business2",
+    "Username": "Hindi3",
+    "UserEmail": "testconst@mail.com",
+    "UserPass": "password23456"
+  },{
+    "Role": "Blood Bank",
+    "BussName": "Test Business3",
+    "Username": "Hindi4",
+    "UserEmail": "testvar@mail.com",
+    "UserPass": "password34567"
+  }
+]
