@@ -8,7 +8,7 @@ import data from '../Utils/registerData.json';
 import { customTest as test,expect } from '../Fixtures/testfixtures';
 
 for (const userData of data) {
-  test(`Data Driven User Registration ${userData.Username}`, async ({ page }) => {
+  test.skip(`Data Driven User Registration ${userData.Username}`, async ({ page }) => {
 
     const entryPage = new EntryPage(page);
     const homePage = new HomePage(page);
@@ -77,7 +77,7 @@ for (const userData of data) {
   });
 }
 
-test.only('User Registration with Fixture', async ({ page, testData }) => {
+test('User Registration with Fixture', async ({ page, testData }) => {
     const entryPage = new EntryPage(page);
     const homePage = new HomePage(page);
     const registrationPage = new RegistrationPage(page);
